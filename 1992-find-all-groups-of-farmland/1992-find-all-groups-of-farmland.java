@@ -15,7 +15,6 @@ class Solution1 {
         for(int i=0; i<m; i++){
             for(int j=0; j<n; j++){
                 if(!vis[i][j] & land[i][j] == 1){
-                    // mat.add(new ArrayList<>(Arrays.asList(i,j)));
                     bfs(vis, land, i, j);
                 }
             }
@@ -54,9 +53,9 @@ class Solution1 {
 // 0-> forestland
 // 1-> farmland
 
-//BFS: 
+//DFS: 
 //T.C: O(m*n)
-//S.C: O(m*n)
+//S.C: O(m+n)
 class Solution {
     int m;
     int n;
@@ -64,7 +63,6 @@ class Solution {
     int maxc;
     List<int[]> ans;
     public int[][] findFarmland(int[][] land) {
-        // mat = new ArrayList<>();
         m = land.length;
         n = land[0].length;
 
